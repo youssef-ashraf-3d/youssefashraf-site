@@ -1,0 +1,308 @@
+{
+  "name": "يوسف أشرف",
+  "name_en": "Youssef Ashraf",
+  "role": "Designer & Developer",
+  "tagline": "من الفكرة للتصميم للكود، كلها بإيد واحدة.",
+  "tagline_en": "From idea to design to code, all in one pair of hands.",
+  "bio": "أنا يوسف أشرف، مصمم جرافيك ومطوّر مواقع من مصر. بحوّل الفكرة لهوية وتصميم وموقع شغال من الألف للياء، وكل شغل بعمله بنفسي وبحرص على أدق التفاصيل.",
+  "bio_en": "I'm Youssef Ashraf, a graphic designer and web developer from Egypt. I turn an idea into an identity, a design and a working website, from A to Z. I do all the work myself and care about the smallest details.",
+  "headline": "أفكّر بالشكل، وأنفّذ بالكود.",
+  "headline_en": "I think in shapes, and ship in code.",
+  "featured": [],
+  "wexcombe": "nlmroj5",
+  "sections": [
+    {
+      "id": "sports",
+      "title": "أندية رياضية",
+      "title_en": "Sports clubs",
+      "items": [
+        {
+          "id": "g01",
+          "title": "رجبى · جرافيك نتيجة",
+          "title_en": "Rugby · Result graphic",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g01.jpg"
+        },
+        {
+          "id": "g02",
+          "title": "كورة قدم · جرافيك نتيجة",
+          "title_en": "Football · Result graphic",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g02.jpg"
+        },
+        {
+          "id": "g03",
+          "title": "كريكيت · كارت ماتش",
+          "title_en": "Cricket · Match card",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g03.jpg"
+        },
+        {
+          "id": "g04",
+          "title": "كورة قدم · جرافيك ماتش",
+          "title_en": "Football · Match graphic",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g04.jpg"
+        },
+        {
+          "id": "g05",
+          "title": "كريكيت · جرافيك نتيجة مفصلة",
+          "title_en": "Cricket · Scorecard graphic",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g05.jpg"
+        }
+      ]
+    },
+    {
+      "id": "schools",
+      "title": "مدارس وجامعات",
+      "title_en": "Schools and colleges",
+      "items": [
+        {
+          "id": "g06",
+          "title": "بانر ستوري",
+          "title_en": "Story banner",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g06.jpg"
+        },
+        {
+          "id": "g07",
+          "title": "بوست صور",
+          "title_en": "Photo post",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g07.jpg"
+        },
+        {
+          "id": "g08",
+          "title": "كارت مناسبة",
+          "title_en": "Event card",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g08.jpg"
+        },
+        {
+          "id": "g09",
+          "title": "بوست من النشرة",
+          "title_en": "Newsletter to post",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g09.jpg"
+        },
+        {
+          "id": "g10",
+          "title": "دعوة",
+          "title_en": "Invitation",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g10.jpg"
+        },
+        {
+          "id": "g11",
+          "title": "كاروسيل",
+          "title_en": "Carousel",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g11.jpg"
+        },
+        {
+          "id": "g12",
+          "title": "كارت تايم لاين",
+          "title_en": "Timeline card",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g12.jpg"
+        },
+        {
+          "id": "g13",
+          "title": "كارت جدول",
+          "title_en": "Timetable card",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g13.jpg"
+        }
+      ]
+    },
+    {
+      "id": "clinics",
+      "title": "عيادات وصحة",
+      "title_en": "Hospitals and clinics",
+      "items": [
+        {
+          "id": "g14",
+          "title": "بوستر للمرضى",
+          "title_en": "Patient poster",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g14.jpg"
+        },
+        {
+          "id": "g15",
+          "title": "ستوري",
+          "title_en": "Story frame",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g15.jpg"
+        }
+      ]
+    },
+    {
+      "id": "property",
+      "title": "عقارات ومقاولات",
+      "title_en": "Property and construction",
+      "items": [
+        {
+          "id": "g16",
+          "title": "شيت تأجير",
+          "title_en": "Letting sheet",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g16.jpg"
+        },
+        {
+          "id": "g17",
+          "title": "كارت مشروع",
+          "title_en": "Project card",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g17.jpg"
+        },
+        {
+          "id": "g18",
+          "title": "سلايد إطلاق",
+          "title_en": "Launch slide",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g18.jpg"
+        },
+        {
+          "id": "g19",
+          "title": "بوستر مشروع",
+          "title_en": "Project poster",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g19.jpg"
+        },
+        {
+          "id": "g20",
+          "title": "بانر تسليم",
+          "title_en": "Completion banner",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g20.jpg"
+        },
+        {
+          "id": "g21",
+          "title": "بوست مشروع",
+          "title_en": "Project post",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g21.jpg"
+        },
+        {
+          "id": "g22",
+          "title": "شيت تعريفي",
+          "title_en": "Profile sheet",
+          "text": "",
+          "text_en": "",
+          "media": "/g/g22.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nlmroj5",
+      "title": "نادي Wexcombe Town · الهوية الكاملة",
+      "items": [
+        {
+          "id": "cxng59e",
+          "title": "هوية نادي Wexcombe Town",
+          "text": "هوية كاملة لنادي كرة قدم: الشعار والألوان والخطوط.",
+          "media": "/wxc/6e9656d6-f38.jpg",
+          "title_en": "Wexcombe Town FC identity",
+          "text_en": "A complete football club identity: crest, colours and type."
+        },
+        {
+          "id": "hjxqg43",
+          "title": "تشكيل المباراة",
+          "text": "تشكيل 4-2-3-1 مرسوم على أرضية الملعب، القائد بالأصفر والبدلاء تحت.",
+          "media": "/wxc/a967091b-08d.jpg",
+          "title_en": "Starting lineup",
+          "text_en": "A 4-2-3-1 team sheet drawn as a pitch, captain in amber, subs along the foot."
+        },
+        {
+          "id": "p8l2xmg",
+          "title": "ماتش داي",
+          "text": "بوستر يوم المباراة: أضواء الملعب تحت المطر، الشعاران وجها لوجه وتفاصيل البداية.",
+          "media": "/wxc/30d255cc-46f.jpg",
+          "title_en": "Matchday",
+          "text_en": "Matchday poster: floodlights in the rain, both crests face to face and the kick-off details."
+        },
+        {
+          "id": "ts4dbsc",
+          "title": "رجل المباراة",
+          "text": "كارت اللاعب الأفضل: الاسم بخط ضخم، الإحصائيات تحته وتقييم المباراة.",
+          "media": "/wxc/6def29bf-d5d.jpg",
+          "title_en": "Man of the match",
+          "text_en": "Player of the match card: huge name, stat line and a rating badge."
+        },
+        {
+          "id": "0g9q07m",
+          "title": "الجماهير في صورة واحدة",
+          "text": "جماهير النادي بالأوشحة مرفوعة في نفس اللحظة: بلد واحدة، وشاح واحد، نادي واحد.",
+          "media": "/wxc/076f1a18-220.jpg",
+          "title_en": "One town, one scarf, one club",
+          "text_en": "The supporters with scarves up in the same second. One town, one scarf, one club."
+        }
+      ],
+      "title_en": "Wexcombe Town FC · the full identity"
+    }
+  ],
+  "links": [
+    {
+      "label": "ashrafyoussef1119@gmail.com",
+      "url": "mailto:ashrafyoussef1119@gmail.com"
+    },
+    {
+      "label": "WhatsApp / Phone: +201143907349",
+      "url": "https://wa.me/201143907349"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/soo_goo116?evlk=a2VwMm9oajV6bGU0"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1CVT8Twi2H/"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://vm.tiktok.com/ZS958tujfcJuR-EPv2d/"
+    },
+    {
+      "label": "Snapchat",
+      "url": "https://www.snapchat.com/add/youssefashr6572?share_id=hV1QgwDpr2w&locale=ar-"
+    },
+    {
+      "label": "Behance",
+      "url": "https://www.behance.net/youssefashraf179"
+    },
+    {
+      "label": "السيرة الذاتية · عربي",
+      "url": "/cv/youssef-ashraf-cv-ar.pdf"
+    },
+    {
+      "label": "CV · English",
+      "url": "/cv/youssef-ashraf-cv-en.pdf"
+    },
+    {
+      "label": "Football design set · Wexcombe Town FC",
+      "url": "/wxc/"
+    }
+  ]
+}

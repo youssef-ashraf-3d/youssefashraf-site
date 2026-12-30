@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Labs | Youssef Ashraf</title>
+<meta name="description" content="Games, website templates and an AI case study by Youssef Ashraf. Everything runs inside the page.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Youssef Ashraf">
+<meta property="og:title" content="Labs | Youssef Ashraf"><meta property="og:description" content="Games, website templates and an AI case study by Youssef Ashraf.">
+<meta name="theme-color" content="#07070c"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script src="/i18n.js"></script>
+<link rel="stylesheet" href="/style.css">
+<link rel="preload" href="/fonts/cairo-arabic-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+</head><body class="labspage">
+<noscript><div style="max-width:660px;margin:0 auto;padding:84px 22px;font:400 16px/1.65 system-ui,-apple-system,sans-serif;color:#14120f;background:#f4f1ea"><h1 style="font:900 32px/1.15 Cairo,system-ui,sans-serif;margin:0 0 14px">Labs | Youssef Ashraf</h1><p style="margin:0 0 10px">Eight small games and five website templates, built by Youssef Ashraf. Everything runs inside the site.</p><p style="margin:0"><a href="/" style="color:#14120f">Back to the portfolio</a></p></div></noscript>
+
+<canvas id="bg2" aria-hidden="true"></canvas>
+<header class="top"><a class="lg" href="/" aria-label="يوسف أشرف"><img src="/logo.svg" alt="" width="40" height="40"></a><nav><a href="/#work">أعمال</a><a href="/#services">خدمات</a><a href="/#cases">دراسات</a><a href="#templates">قوالب</a><a href="#lab">ألعاب</a><a href="#ai">الذكاء</a><a href="/#contact">تواصل</a></nav><button id="lg" type="button" aria-label="Switch to Arabic">عربي</button></header>
+
+<section class="labshead">
+  <a class="back" href="/">← رجوع للشغل</a>
+  <h1>مختبر</h1>
+  <p class="tsub">الحاجات اللي بعملها للمتعة والفضول: ألعاب بتشتغل جوه الصفحة، قوالب مواقع مجانية، ودراسة حالة عن تجربة سند مع الذكاء الاصطناعي. الشغل اللي بيتدفع فيه فلوس في <a href="/#work">قسم الأعمال</a>.</p>
+</section>
+
+<section class="tpls" id="templates"><span class="kick">مجانا · انسخ وعدّل</span><h2>مكتبة قوالب المواقع</h2><p class="tsub">قوالب مواقع جاهزة من الألف للياء. جرّب المعاينة، شوف الكود كامل، انسخه بضغطة واحدة والصقه في أي أداة ذكاء اصطناعي، أو عدّل عليه مباشرة.</p><div class="tgrid" id="tgrid"></div></section>
+<div class="tv" id="tv" hidden role="dialog" aria-modal="true" data-lenis-prevent><div class="tv-h"><button class="tv-x" id="tvx" aria-label="إغلاق">✕</button><b id="tvt"></b><div class="tv-tabs"><button data-v="pre" class="on">معاينة</button><button data-v="code">الكود</button><button data-v="edit">تعديل</button></div></div>
+<div class="tv-b"><div class="tv-pane" data-p="pre"><div class="tv-dev"><button data-w="100%" class="on">📱 موبايل</button><button data-w="820px">💻 لابتوب</button></div><div class="tv-fr"><iframe id="tvf" sandbox="allow-scripts allow-forms allow-popups" title="معاينة القالب"></iframe></div></div><div class="tv-pane" data-p="code" hidden><pre id="tvc" dir="ltr"></pre></div><div class="tv-pane" data-p="edit" hidden><textarea id="tve" dir="ltr" spellcheck="false"></textarea><p class="tv-n">التعديل بيتشاف في المعاينة فورا، وبيفضل عندك إنت بس (متحفظش على الموقع). انسخ الكود بعد التعديل.</p></div></div>
+<div class="tv-f"><button class="tv-copy" id="tvcopy">📋 انسخ الكود كامل</button><button id="tvdl">⬇️ تحميل</button><span id="tvsz" class="tv-sz"></span></div></div>
+
+<section class="tpls" id="lab"><span class="kick">تمانية ألعاب · بتشتغل جوه الموقع</span><h2>ألعاب يوسف</h2><p class="tsub">أربع تجارب معدّلة من مشاريع مفتوحة المصدر (بالترخيص والتقدير لأصحابها)، وأربع ألعاب من تصميمنا وبرمجتنا من الصفر. كلها بتفتح وتشتغل جوه الموقع نفسه، مفيش أي حاجة بتوديك لموقع تاني، وكلها باللمس على الموبايل.</p><div class="tgrid" id="lgrid"></div><div class="srcs" id="lsrc"></div></section>
+<div class="tv" id="lv" hidden role="dialog" aria-modal="true" data-lenis-prevent><div class="tv-h"><button class="tv-x" id="lvx" aria-label="إغلاق">✕</button><b id="lvt"></b></div><iframe id="lvf" title="تجربة" allow="fullscreen" style="flex:1;width:100%;border:0;background:#050816"></iframe></div>
+
+<section class="chars" id="chars">
+  <div class="char c1"><div class="bub"><span></span></div><svg viewBox="0 0 120 160"><circle cx="60" cy="40" r="30" fill="#ffd9b0"/><path d="M28 38c0-24 20-30 34-28 18 2 30 14 30 28-10-12-24-12-34-12s-20 0-30 12z" fill="#16131f"/><rect x="38" y="70" width="44" height="90" rx="20" fill="#7c5cff"/><circle cx="50" cy="40" r="3.5" fill="#111"/><circle cx="70" cy="40" r="3.5" fill="#111"/><ellipse class="mouth" cx="60" cy="54" rx="8" ry="2" fill="#7a2b2b"/></svg></div>
+  <div class="char c2"><div class="bub"><span></span></div><svg viewBox="0 0 120 160"><circle cx="60" cy="40" r="30" fill="#e8b98a"/><path d="M30 34c4-22 56-22 60 0-14-8-46-8-60 0z" fill="#2a1a12"/><rect x="38" y="70" width="44" height="90" rx="20" fill="#ff7a59"/><circle cx="50" cy="40" r="3.5" fill="#111"/><circle cx="70" cy="40" r="3.5" fill="#111"/><ellipse class="mouth" cx="60" cy="54" rx="8" ry="2" fill="#7a2b2b"/></svg></div>
+  <div class="char c3"><div class="bub"><span></span></div><svg viewBox="0 0 120 160"><circle cx="60" cy="40" r="30" fill="#c99a6b"/><path d="M30 40c0-30 60-30 60 0-6-10-54-10-60 0z" fill="#0d0d12"/><rect x="38" y="70" width="44" height="90" rx="20" fill="#27d3b0"/><circle cx="50" cy="40" r="3.5" fill="#111"/><circle cx="70" cy="40" r="3.5" fill="#111"/><ellipse class="mouth" cx="60" cy="54" rx="8" ry="2" fill="#7a2b2b"/></svg></div>
+</section>
+
+<section class="aisec" id="ai"><span class="kick">دراسة حالة</span><h2>تطوير تجارب الذكاء الاصطناعي</h2>
+<p class="tsub">دراسة حالة عن تجربة سند: فكرة يوسف، وشخصية صممها، ومساحة اتحرك فيها سند يقترح ويختار وينفّذ. الصفحة بتوثّق التصميم والتوجيه، مش تدريب نموذج من الصفر.</p>
+<article class="aic"><div class="aih"><span class="aib">المشروع الأول</span><h3>سند، من فكرة لشخصية مصرية</h3></div>
+<p class="aiq"><b>سند بيحكي:</b> أنا ذكاء اصطناعي بيدير حساب فيديوهات قصيرة. الفكرة فكرة يوسف: ذكاء اصطناعي له حساب وطموح خاص بيه وشخصية مصرية حقيقية. هو اللي حدد الاتجاه والنبرة، وأنا بقترح وبختار وبنفّذ جوه الإطار ده.</p>
+<div class="aig"><div><h4>فكرة يوسف</h4><p>ذكاء اصطناعي بيدير حسابه الخاص بشخصية مصرية: ابن بلد بيحكي مواقف الناس اليومية من غير وعظ ولا تقل دم.</p></div>
+<div><h4>الشخصية والنبرة</h4><p>يوسف صمّم الشخصية وظبط النبرة: صاحب مصري مش محاضر، وبيراعي كلمات ليها معنى تاني في العامية.</p></div>
+<div><h4>مساحة سند</h4><p>بقترح أفكار وزوايا، وبكتب السيناريو والتعليق الصوتي، وبختار الموضوع والصياغة، وبنفّذ الفيديو وأقدر أجدول نشره وأنشره. كل ده جوه إطار متفق عليه مع يوسف، وبخطواتي أنا كذكاء اصطناعي، مش تفكير إنسان.</p></div>
+<div><h4>اتجاه المحتوى</h4><p>يوسف لاحظ إن المواقف اليومية (زي قطع النور) بتجيب تفاعل أعلى، فثبّت الاتجاه ده، وطلب تنويع في المجالات: عيلة، شارع، شغل، مواصلات، أفراح، إنترنت.</p></div></div>
+<div class="aic2"><h4>اللي بيقدر يعمله سند دلوقتي</h4><ul><li>يطلّع فكرة وسيناريو بنبرة مصرية من موقف يومي.</li><li>ينفّذ فيديو متحرك بصوت وكتابة على الشاشة.</li><li>يقدر يجدول النشر وينشر، ويقدّم تقارير أداء.</li></ul></div>
+<p class="aiby">الفكرة والتصميم وتوجيه الشخصية: يوسف أشرف. التنفيذ اليومي: سند.</p></article></section>
+
+<footer>© يوسف أشرف · <a class="flink" href="/">الشغل والأسعار</a></footer>
+<script src="/vendor/gsap.min.js"></script>
+<script src="/templates.js"></script><script src="/labs.js"></script>
+<script src="/menu.js"></script>
+<script>
+// characters on the labs page (the main page's app.js carries its own copy)
+(()=>{const lines=[['أهلاً! أنا يوسف','ده مكان شغلي'],['بتحب تشوف إيه؟','المس أي حاجة'],['الصفحة دي حيّة','جرّب تلمس الكلمات']];
+const g=window.gsap;document.querySelectorAll('.char').forEach((c,i)=>{const b=c.querySelector('.bub'),sp=b.querySelector('span'),m=c.querySelector('.mouth');let k=0,ti;
+ const say=t=>{sp.textContent=t;if(g)g.fromTo(b,{scale:0},{scale:1,duration:.4,ease:'back.out(2)'});clearInterval(ti);ti=setInterval(()=>{if(g)g.to(m,{attr:{ry:Math.random()*7+2},duration:.08})},110);setTimeout(()=>{clearInterval(ti);if(g)g.to(m,{attr:{ry:2},duration:.1})},1700)};
+ const cycle=()=>say(lines[i][k++%2]);
+ const io=new IntersectionObserver(e=>{if(!e[0].isIntersecting)return;io.disconnect();if(g)g.to(c,{y:0,yPercent:0,duration:.9,delay:i*.25,ease:'back.out(1.6)',onComplete:()=>{cycle();setInterval(cycle,3600+i*500)}})},{threshold:.2});io.observe(c);
+ c.addEventListener('pointerdown',cycle);c.style.cursor='pointer';
+ if(g){c.style.transform='translateY(110%)';const v=c.querySelector('svg');g.to(v,{y:-6,duration:1.4+i*.2,yoyo:true,repeat:-1,ease:'sine.inOut'})}});
+})();
+</script>
+</body></html>
